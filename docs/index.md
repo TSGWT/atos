@@ -4,6 +4,7 @@
 - [Projects, Collections and Tasks](projects.md)
 - [Taxes](taxes.md)
 - [Reports](reports.md)
+- [Sample Catalog CSV](catalog_sample.md)
 - [Modules](https://github.com/jbelelieu/atos_modules)
 - [FAQ](faq.md)
 
